@@ -1,0 +1,101 @@
+/* PAGE */
+.report-card {
+  /* sidebar space */
+  padding: 30px;
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+  margin: 100px;
+   
+}
+
+/* HEADINGS */
+.report-card h2 {
+  text-align: center;
+  color: #1976d2;
+  margin-bottom: 5px;
+  font-size: 28px;
+}
+
+.report-card h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* TABLE */
+.report-card table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* TABLE HEAD */
+.report-card thead {
+  background: #1976d2;
+  color: white;
+}
+
+.report-card th {
+  padding: 14px;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* TABLE BODY */
+.report-card td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* ROW HOVER */
+.report-card tbody tr:hover {
+  background: #f1f7ff;
+  transition: 0.3s;
+}
+
+/* SUMMARY SECTION */
+.summary-box {
+  margin-top: 25px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.summary-box h3 {
+  text-align: left;
+  margin: 10px 0;
+  color: #444;
+}
+
+/* FINAL GRADE */
+.final-grade {
+  color: green;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .report-card {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .report-card table {
+    font-size: 12px;
+    overflow-x: auto;
+    display: block;
+  }
+
+  .summary-box {
+    width: 100%;
+  }
+}

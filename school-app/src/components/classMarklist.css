@@ -1,0 +1,52 @@
+.marklist-page {
+    /* 👈 admin sidebar space */
+  padding: 20px;
+  background: #f4f6f9;
+  min-height: 100vh;
+  margin: 100px;
+   margin-left: 200px;
+}
+
+/* Title */
+.page-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* GRID */
+.mark-grid {
+  display: grid;
+  grid-template-columns: repeat(7,1fr);
+  gap: 15px;
+}
+
+/* CARD */
+.mark-card {
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  font-size: 13px;
+}
+
+/* hover effect */
+.mark-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* student name */
+.student-name {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #1976d2;
+}
+
+/* text spacing */
+.mark-info p {
+  margin: 3px 0;
+}

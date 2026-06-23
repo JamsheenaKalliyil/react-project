@@ -1,0 +1,333 @@
+
+.details-wrap{
+    margin-left: 18%;
+    min-height: 100vh;
+    padding: 50px 20px;
+    background: #f3f6fb;
+}
+
+.details-card{
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.profile-section{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.profile-image img{
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #e2e8f0;
+}
+
+.profile-info h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #1e293b;
+}
+
+.profile-info p{
+    margin-bottom: 8px;
+    color: #475569;
+    font-size: 16px;
+    position: relative;
+}
+
+.info-section{
+    margin-top: 30px;
+}
+
+.info-section h3{
+    margin-bottom: 20px;
+    color: #0f172a;
+    font-size: 24px;
+}
+
+.info-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.info-grid div{
+    background: #f8fafc;
+    padding: 18px;
+    border-radius: 14px;
+}
+
+.info-grid span{
+    display: block;
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 8px;
+}
+
+.info-grid p{
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.attendance-box{
+    margin-top: 35px;
+}
+
+.attendance-box h3{
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.attendance-stats{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.present-box,
+.absent-box,
+.mark-box{
+    flex: 1;
+    min-width: 160px;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+    color: white;
+}
+
+.present-box{
+    background: linear-gradient(135deg,#22c55e,#16a34a);
+}
+
+.absent-box{
+    background: linear-gradient(135deg,#ef4444,#dc2626);
+}
+
+.mark-box{
+    background: linear-gradient(135deg,#3b82f6,#2563eb);
+    width:5%;
+    margin: 10px 20px
+}
+
+.present-box h4,
+.absent-box h4,
+.mark-box h4{
+    margin-bottom: 10px;
+}
+
+.present-box p,
+.absent-box p,
+.mark-box p{
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.details-btns{
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.details-btns .details-btn{
+    
+    min-width: 180px;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+.topper{
+    background-color: red;
+    border-radius: 10px;
+    position: absolute;
+    top: 20%;
+    right: 10%;
+    border: 1px solid red;
+    color: white;
+}
+.react-calendar{
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    font-family: sans-serif;
+}
+
+/* navigation */
+
+.react-calendar__navigation{
+    margin-bottom: 20px;
+}
+
+.react-calendar__navigation button{
+    font-size: 18px;
+    background: none;
+    border: none;
+    color: #2563eb;
+    min-width: 44px;
+}
+
+/* week names */
+
+.react-calendar__month-view__weekdays{
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #334155;
+}
+
+/* normal day */
+
+.react-calendar__tile{
+    height: 55px;
+    border-radius: 12px !important;
+    margin: 2px;
+    background: #facc15 !important;
+    color: black !important;
+    font-weight: 600;
+}
+
+/* hover */
+
+.react-calendar__tile:hover{
+    background: #fde047 !important;
+}
+
+/* present */
+
+.present-day{
+    background: #22c55e !important;
+    color: white !important;
+}
+
+/* absent */
+
+.absent-day{
+    background: #ef4444 !important;
+    color: white !important;
+}
+
+/* today */
+
+.react-calendar__tile--now{
+    border: 2px solid #2563eb !important;
+}
+
+/* active click */
+
+.react-calendar__tile--active{
+    background: #2563eb !important;
+    color: white !important;
+}
+.attendance-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+.month-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.month-selector select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.attendance-cards {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  padding: 15px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card.total {
+  background: #4a90e2;
+}
+
+.card.present {
+  background: #2ecc71;
+}
+
+.card.absent {
+  background: #e74c3c;
+}
+
+.card h4 {
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.absent-section {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.absent-section ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.no-absent {
+  color: green;
+  font-weight: bold;
+}
+
+@media(max-width:768px){
+
+    .details-wrap{
+        margin-left: 0;
+        padding: 20px 10px;
+    }
+
+    .details-card{
+        padding: 20px;
+    }
+
+    .profile-section{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .details-btns{
+        flex-direction: column;
+    }
+
+}

@@ -1,0 +1,26 @@
+/* footer.css */
+
+.footer {
+  background: white;
+  color: rgb(168, 157, 157);
+  text-align: center;
+  padding: 15px 15px;
+  margin-top: 40px;
+  
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, .5);
+}
+
+.footer h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.footer p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.footer-text {
+  color: #dbe7ff;
+  font-size: 14px;
+}

@@ -1,0 +1,54 @@
+
+.parent-login-wrap{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f4f6f9;
+}
+
+.parent-login-form{
+    width:350px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.parent-login-form h2{
+    text-align:center;
+    color:#1976d2;
+    margin-bottom:10px;
+}
+
+.parent-login-form input{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+}
+
+.parent-login-form button{
+    padding:12px;
+    background:#1976d2;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.parent-login-form button:hover{
+    background:#125bb5;
+}
+
+.parent-login-form p{
+    color:red;
+    font-size:12px;
+    margin:0;
+}
+
