@@ -74,6 +74,10 @@ const Nav = () => {
             <Link to="/contacts" className="nav-link nav-item">
               Contact
             </Link>
+             <Link to="/contacts" className="nav-link nav-item">
+              Change
+            </Link>
+
 
             {parent ? (
               <button
